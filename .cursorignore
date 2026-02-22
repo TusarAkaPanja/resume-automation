@@ -1,0 +1,11 @@
+.env                      # Environment variables file
+.env.local                # Local environment variables file
+.env.development           # Development environment variables file
+.env.production            # Production environment variables file
+.env.test                 # Test environment variables file
+.env.test.local           # Local test environment variables file
+.env.test.local.development # Local test development environment variables file
+.env.test.local.production # Local test production environment variables file
+.env.test.local.test      # Local test test environment variables file
+.env.test.local.test.development # Local test test development environment variables file
+.env.test.local.test.production # Local test test production environment variables file
